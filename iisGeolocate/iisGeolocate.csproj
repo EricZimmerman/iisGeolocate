@@ -17,7 +17,7 @@
         <ApplicationIcon>GlobeInfo.ico</ApplicationIcon>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="System.CommandLine" Version="3.0.0" />
+        <PackageReference Include="System.CommandLine" Version="3.0.1" />
     </ItemGroup>
     <ItemGroup>
         <None Include="SampleIISLog.log" />
@@ -35,8 +35,8 @@
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
         <PackageReference Include="MaxMind.GeoIP2" Version="6.2.0" />
-        <PackageReference Include="Serilog" Version="4.4.1" />
-        <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
-        <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+        <PackageReference Include="Serilog" Version="4.4.2" />
+        <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
+        <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
     </ItemGroup>
 </Project>
